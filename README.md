@@ -69,8 +69,8 @@ Make sure the following tools and services are available before proceeding:
 Download the project source code and move into its root directory.
 
 ```bash
-git clone https://github.com/rohitraj003/SnapLink.git
-cd SnapLink
+git clone https://github.com/RaunakRajTiwari/BlinkURL.git
+cd BlinkURL
 ```
 
 **2. Install Backend Dependencies**
